@@ -4,6 +4,10 @@
 
 I work for a mobility company in central Tokyo by day, and I'm finalising my movie & TV ranking app by night. Beta release is due this month and I'm hoping to release to production January 1st. 
 
+My second son entered the world (use the heat map below to guess his birthday...) 
+
+And I'm renovating a Japanese Kominka as a way to ensure I don't spend all day on the computer (and also to eventually live in I guess) 
+
 ### What am I working on? 
 
 - 🔭 Current passion project: A movie and TV ranking app built in SvelteKit and Phoenix with a built in FastAPI microservice. With much regret, I've dropped the myvu name as it was, to some degree, taken...
